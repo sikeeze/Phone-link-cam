@@ -4,8 +4,6 @@ Turn your Android or iPhone camera into a low-latency virtual webcam for Windows
 
 > **Status:** early development. Semua fitur di bawah adalah rencana sampai fasenya selesai dan terukur. Angka latensi dan performa adalah **target**, bukan hasil yang sudah terbukti.
 
-> **Untuk AI agent:** baca seluruh README ini sebelum mengerjakan tugas apa pun. Bagian [Panduan untuk AI Agent](#panduan-untuk-ai-agent) adalah sumber kebenaran tunggal. Jika ada yang ambigu, berhenti dan tanya.
-
 ## Daftar isi
 
 - [Fitur](#fitur)
@@ -15,7 +13,6 @@ Turn your Android or iPhone camera into a low-latency virtual webcam for Windows
 - [Struktur proyek](#struktur-proyek)
 - [Target performa](#target-performa)
 - [Risiko yang diketahui](#risiko-yang-diketahui)
-- [Panduan untuk AI Agent](#panduan-untuk-ai-agent)
 - [Roadmap](#roadmap)
 - [Lisensi](#lisensi)
 
